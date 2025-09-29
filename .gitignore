@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.eggs/
+.Python
+build/
+dist/
+pip-wheel-metadata/
+
+# Virtual environments
+.env
+.env.*
+.venv/
+venv/
+
+# Node / web
+web/node_modules/
+web/.cache/
+web/dist/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log
+
+# Data & checkpoints
+assets/
+models/
+hf_home/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+
+# Tools & binaries
+tools/gltfpack/
+*.exe
+*.zip
+*.rar
+*.7z
+
+# IDE / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Misc
+tmp/
+*.tmp

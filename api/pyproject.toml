@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fish-ai"
+version = "0.1.0"
+description = "AI-powered fish generation service"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.30.0",
+    "celery>=5.4.0",
+    "redis>=5.0.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "diffusers>=0.29.0",
+    "torch>=2.8.0",
+    "huggingface-hub>=0.24.0",
+    "Pillow>=10.3.0",
+    "openai>=1.40.0",
+    "numpy>=1.26.0",
+    "trimesh>=4.4.0",
+    "pygltflib>=1.16.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
